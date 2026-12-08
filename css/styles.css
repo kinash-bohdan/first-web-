@@ -1,10 +1,41 @@
+:root{
+    --color-brand-light: #819B57;
+    --color-brand-dark: green;
+    --color-basic-light: #FAF4EA;
+    --color-basic-dark:#31261A;
+}
+
+ul{
+    list-style-type: none;
+}
 .button {
-    color: #FAF4EA;
-    background-color: #819B57;
-    border: 2px solid #819B57;
+    color: var(--color-basic-light);
+    background-color: var(--color-brand-light);
+    border: 2px solid var(--color-brand-light);
     border-radius: 8px;
+    cursor: pointer;
     
 }
 .button:hover {
-background-color: #1452fd;
+color: #465929;
+background-color: transparent;
+}
+.link{
+    color: var(--color-basic-light);
+}
+.link:hover {
+    color: var(--color-brand-light);
+}
+.hero-title {
+   color: var(--color-basic-light);
+}
+.hero-title .accent{
+    color: var(--color-brand-light);
+}
+.advantages{
+    background-color: #68833c;
+    color: var(--color-basic-light);
+}
+.section-header{
+    color: var(--color-basic-dark)
 }
