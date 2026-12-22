@@ -17,18 +17,20 @@
   <body>
     <header>
       <div class="container">
-        <nav>
-          <a href="/">
-            <img src="/media/image.png" alt="" />
-          </a>
-          <ul>
-            <li><a class="link" href="#traditions">Наші традиції</a></li>
-            <li><a class="link" href="#chefs">Шеф-кухарі</a></li>
-            <li><a class="link" href="#formats">Формати</a></li>
-            <li><a class="link" href="#contacts">Контакти</a></li>
-          </ul>
-        </nav>
-        <button type="button" class="button">Замовити дзвінок</button>
+        <div class="header-container">
+          <nav class="header-nav">
+            <a href="/">
+              <img src="/media/image.png" alt="" height="55" width="115" />
+            </a>
+            <ul class="header-menu">
+              <li><a class="link" href="#traditions">Наші традиції</a></li>
+              <li><a class="link" href="#chefs">Шеф-кухарі</a></li>
+              <li><a class="link" href="#formats">Формати</a></li>
+              <li><a class="link" href="#contacts">Контакти</a></li>
+            </ul>
+          </nav>
+          <button type="button" class="button">Замовити дзвінок</button>
+        </div>
       </div>
     </header>
     <main>
@@ -39,7 +41,7 @@
           </h1>
         </div>
       </section>
-      <section>
+      <section class="advantages-section">
         <div class="container">
           <h2 class="visually-hidden">Переваги</h2>
           <ul class="advantages">
@@ -51,26 +53,32 @@
       </section>
       <section class="section" id="traditions">
         <div class="container">
-          <h2 class="traditions-section-title section-header">
-            Новий формат традицій
-          </h2>
-          <p class="traditions-text">
-            <span class="upper brand">shop bakery</span> — це пекарня, яка взяла
-            все найкраще, і зберегла смак традиційної випічки та натуральність
-            інгредієнтів.
-          </p>
-          <p class="traditions-text">
-            Ми працюємо як найвідоміші мережі—
-            <span class="brand">5 хвилин і замовлення готове. </span>
-            А ще у наших пекарень стильний дизайн та висока якість
-            обслуговування!
-          </p>
-          <img
-            src="https://img.magnific.com/free-photo/cheerful-young-man-baker-standing-bakery-holding-bread_171337-16120.jpg?semt=ais_hybrid&w=740&q=80"
-            alt=""
-            width="750"
-            height="600"
-          />
+          <div class="format-container">
+            <div class="format-text-container">
+              <div>
+                <h2 class="traditions-section-title section-header">
+                  Новий формат традицій
+                </h2>
+                <p class="traditions-text">
+                  <span class="upper brand">shop bakery</span> — це пекарня, яка
+                  взяла все найкраще, і зберегла смак традиційної випічки та
+                  натуральність інгредієнтів.
+                </p>
+                <p class="traditions-text">
+                  Ми працюємо як найвідоміші мережі—
+                  <span class="brand">5 хвилин і замовлення готове. </span>
+                  А ще у наших пекарень стильний дизайн та висока якість
+                  обслуговування!
+                </p>
+              </div>
+            </div>
+            <img
+              src="https://img.magnific.com/free-photo/cheerful-young-man-baker-standing-bakery-holding-bread_171337-16120.jpg?semt=ais_hybrid&w=740&q=80"
+              alt=""
+              width="600"
+              height="600"
+            />
+          </div>
         </div>
       </section>
       <section class="section" id="chefs">
@@ -102,9 +110,9 @@
       <section class="section" id="formats">
         <div class="container">
           <h2 class="format-section-title section-header">Формати</h2>
-          <ul>
+          <ul class="format-list">
             <li>
-              <article>
+              <article class="format-card">
                 <h3 class="format-title" lang="en">Walrus</h3>
                 <div class="format-text">
                   <p>Площа: до 120 м2</p>
@@ -118,7 +126,7 @@
               </article>
             </li>
             <li>
-              <article>
+              <article class="format-card">
                 <h3 class="format-title" lang="en">Horseshoe</h3>
                 <div class="format-text">
                   <p>Площа: до 25 м2</p>
@@ -129,7 +137,7 @@
               </article>
             </li>
             <li>
-              <article>
+              <article class="format-card">
                 <h3 class="format-title" lang="en">Handlebar</h3>
                 <div class="format-text">
                   <p>Площа: до 15 м2</p>

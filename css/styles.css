@@ -14,6 +14,25 @@
     margin: 0 auto;
     padding: 0 24px;
     
+
+}
+.header-container{
+    display: flex;
+    background:grey;
+    gap:40px
+    
+}
+.header-nav{
+    flex-grow: 1;
+    display: flex;
+    align-items:center;
+    gap:40px;
+}
+.header-menu{
+    display:flex;
+    flex-grow:1;
+    gap: 64px;
+    justify-content: center;
 }
 body {
 color: var(--color-basic-dark);
@@ -31,6 +50,8 @@ address{
 }
 ul{
     list-style-type: none;
+    margin:0;
+    padding:0;
 }
 
 h1,h2,h3,h4,h5,h6,p{
@@ -86,9 +107,17 @@ background-color: transparent;
 .hero-section{
     padding:272px 0;
 }
-.advantages{
+.advantages-section{
     background-color: #68833c;
+    
+    
+}
+.advantages{
+    display: flex;
     color: var(--color-basic-light);
+    gap:40px;
+    justify-content:space-between;
+    padding: 16px 0;
 }
 .section-header{
     color: var(--color-basic-dark);
@@ -107,10 +136,22 @@ background-color: transparent;
     color: var(--color-brand-light);
     font-weight: 600;
 }
+.traditions-text:last-child{
+ max-width:340px;
+}
+.format-container{
+    display:flex;
+    justify-content: space-between;
+    gap:40px;
+}
+.traditions-content{
+max-width:710;
+}
 .advantages-item {
     font-size: 20;
     font-weight: 300;
 }
+
 .chefs-title {
     font-size:40;
     font-weight:600;
@@ -130,7 +171,15 @@ background-color: transparent;
 .format-section-title {
     margin-bottom: 80px;
 }
+.format-card{
+ border:1px solid grey;
+ padding:24px;
 
+}
+.format-list{
+    display:flex;
+    gap:20px;
+}
 .contact-section-title {
     margin-bottom: 16px;
 }
